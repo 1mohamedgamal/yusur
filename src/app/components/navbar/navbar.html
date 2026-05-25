@@ -1,0 +1,65 @@
+<!--
+  NAVBAR — fixed solid navy bar, ONE flex row, space-between.
+  Left: gold wordmark. Right: links (24px gap) + lang toggle + CTA.
+  NO <app-navbar> nested inside any other component.
+-->
+<header class="yusr-nav" [class.scrolled]="scrolled()">
+  <div class="nav-inner">
+
+    <!-- ── Brand / Wordmark ── -->
+    <a href="#" class="nav-brand" (click)="closeMenu()">
+      <!-- يُسر logo mark — three calligraphic wing blades + diacritical dot -->
+      <svg width="42" height="37" viewBox="0 0 100 88" fill="none" aria-hidden="true">
+        <!-- Blade 1: outermost / largest — hooked base, wide sweep -->
+        <path d="M5 80 C1 85,55 40,90 18 C64 27,14 61,10 69 Z" fill="#C8A85F"/>
+        <!-- Blade 2: middle -->
+        <path d="M13 65 C10 69,62 29,92 13 C68 21,22 51,18 56 Z" fill="#C8A85F"/>
+        <!-- Blade 3: innermost / narrowest — steepest curve -->
+        <path d="M23 50 C20 54,68 21,94 8 C72 16,33 39,28 44 Z" fill="#C8A85F"/>
+        <!-- Diacritical dot at the very top -->
+        <circle cx="92" cy="4" r="3" fill="#C8A85F"/>
+      </svg>
+      <span class="nav-brand-text">{{ ts.t().nav.brand }}</span>
+    </a>
+
+    <!-- ── Desktop: links + lang toggle + CTA (hidden on mobile) ── -->
+    <nav class="nav-desktop" aria-label="Main navigation">
+      <a href="#destinations" class="nav-link">{{ ts.t().nav.destinations }}</a>
+      <a href="#features"     class="nav-link">{{ ts.t().nav.whyYusr }}</a>
+      <a href="#contact"      class="nav-link">{{ ts.t().nav.contact }}</a>
+      <button class="nav-lang-btn" (click)="ts.toggle()" type="button">
+        {{ ts.t().nav.langToggle }}
+      </button>
+      <a href="#contact" class="nav-cta">{{ ts.t().nav.cta }}</a>
+    </nav>
+
+    <!-- ── Mobile: hamburger (visible on mobile only) ── -->
+    <button
+      class="nav-hamburger"
+      [class.open]="menuOpen()"
+      (click)="toggleMenu()"
+      type="button"
+      [attr.aria-expanded]="menuOpen()"
+      aria-label="Toggle menu"
+    >
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+    </button>
+  </div>
+</header>
+
+<!-- ── Mobile menu (outside header, below it) ── -->
+<div class="nav-mobile-menu" [class.open]="menuOpen()" role="navigation">
+  <div class="nav-mobile-inner">
+    <a href="#destinations" class="nav-mobile-link" (click)="closeMenu()">{{ ts.t().nav.destinations }}</a>
+    <a href="#features"     class="nav-mobile-link" (click)="closeMenu()">{{ ts.t().nav.whyYusr }}</a>
+    <a href="#contact"      class="nav-mobile-link" (click)="closeMenu()">{{ ts.t().nav.contact }}</a>
+    <div class="nav-mobile-actions">
+      <button class="nav-lang-btn" (click)="ts.toggle(); closeMenu()" type="button">
+        {{ ts.t().nav.langToggle }}
+      </button>
+      <a href="#contact" class="nav-cta" (click)="closeMenu()">{{ ts.t().nav.cta }}</a>
+    </div>
+  </div>
+</div>

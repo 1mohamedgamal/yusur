@@ -1,0 +1,82 @@
+.quote-section {
+  position: relative;
+  padding-top: 7rem;
+  padding-bottom: 7rem;
+  overflow: hidden;
+  background: #E8DDC9;
+}
+
+.quote-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.quote-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.18;
+}
+
+.quote-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(232, 221, 201, 0.97) 0%, rgba(232, 221, 201, 0.88) 100%);
+}
+
+.quote-content {
+  position: relative;
+  z-index: 1;
+}
+
+.quote-mark {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 8rem;
+  line-height: 0.5;
+  color: #C8A85F;
+  opacity: 0.35;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.quote-text {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.55;
+  color: #1E2A44;
+  margin: 0 0 2rem;
+  letter-spacing: 0.01em;
+}
+
+[dir="rtl"] .quote-text {
+  font-family: 'Tajawal', sans-serif;
+  font-style: normal;
+  font-weight: 300;
+  font-size: clamp(1.375rem, 2.2vw, 2rem);
+  line-height: 1.75;
+  letter-spacing: 0;
+}
+
+.quote-divider {
+  width: 3rem;
+  height: 1.5px;
+  background: #C8A85F;
+  margin: 0 auto 1.5rem;
+}
+
+.quote-author {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8125rem;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #C8A85F;
+}
+
+[dir="rtl"] .quote-author {
+  font-family: 'Tajawal', sans-serif;
+  letter-spacing: 0;
+}

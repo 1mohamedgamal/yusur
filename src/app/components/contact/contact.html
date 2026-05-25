@@ -1,0 +1,83 @@
+<section class="contact-section" id="contact">
+  <div class="section-container">
+    <div class="contact-layout" reveal>
+
+      <!-- Left: intro text -->
+      <div>
+        <span class="section-label">{{ ts.t().contact.sectionLabel }}</span>
+        <h2 class="section-title">{{ ts.t().contact.title }}</h2>
+        <span class="gold-rule"></span>
+        <p class="section-subtitle">{{ ts.t().contact.subtitle }}</p>
+
+        <div class="contact-trust">
+          @for (item of ts.t().contact.trust; track item) {
+            <div class="contact-trust-item">
+              <span class="contact-trust-dot"></span>
+              <span>{{ item }}</span>
+            </div>
+          }
+        </div>
+      </div>
+
+      <!-- Right: form -->
+      <div>
+        @if (!submitted()) {
+          <form class="contact-form" (ngSubmit)="submit()" novalidate>
+
+            <div class="form-group">
+              <label class="form-label" for="c-name">{{ ts.t().contact.namePlaceholder }}</label>
+              <input
+                id="c-name" type="text" name="name"
+                class="form-input"
+                [(ngModel)]="form.name"
+                [placeholder]="ts.t().contact.namePlaceholder"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-email">{{ ts.t().contact.emailPlaceholder }}</label>
+              <input
+                id="c-email" type="email" name="email"
+                class="form-input"
+                [(ngModel)]="form.email"
+                [placeholder]="ts.t().contact.emailPlaceholder"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-msg">{{ ts.t().contact.messagePlaceholder }}</label>
+              <textarea
+                id="c-msg" name="message"
+                class="form-input"
+                [(ngModel)]="form.message"
+                [placeholder]="ts.t().contact.messagePlaceholder"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="form-submit">
+              {{ ts.t().contact.submit }}
+              <svg class="form-submit-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+          </form>
+        } @else {
+          <div class="form-success">
+            <div class="form-success-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8A85F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <p class="form-success-msg">{{ ts.t().contact.success }}</p>
+          </div>
+        }
+      </div>
+
+    </div>
+  </div>
+</section>

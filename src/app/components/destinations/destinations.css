@@ -1,0 +1,199 @@
+/* ── Section Layout ─────────────────────────────────────────── */
+.section-padding {
+  padding-top: 7rem;
+  padding-bottom: 7rem;
+}
+
+.section-header {
+  max-width: 680px;
+}
+
+.section-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #C8A85F;
+}
+
+[dir="rtl"] .section-label {
+  font-family: 'Tajawal', sans-serif;
+  letter-spacing: 0.1em;
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 400;
+  color: #1E2A44;
+  line-height: 1.15;
+  padding-bottom: 1rem;
+}
+
+[dir="rtl"] .section-title {
+  font-family: 'Tajawal', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.section-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 300;
+  line-height: 1.8;
+  color: #1E2A44;
+  opacity: 0.6;
+}
+
+[dir="rtl"] .section-subtitle {
+  font-family: 'Tajawal', sans-serif;
+  font-size: 1rem;
+}
+
+/* ── Card ─────────────────────────────────────────────────── */
+.destination-card {
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid rgba(200, 168, 95, 0.12);
+  box-shadow: 0 4px 24px rgba(35, 47, 73, 0.06);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 48px rgba(35, 47, 73, 0.14);
+}
+
+.card-image-wrap {
+  position: relative;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.destination-card:hover .card-image {
+  transform: scale(1.05);
+}
+
+.card-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(30, 42, 68, 0.55) 0%, transparent 55%);
+}
+
+.card-region-badge {
+  position: absolute;
+  top: 1rem;
+  inset-inline-start: 1rem;
+  background: rgba(200, 168, 95, 0.92);
+  color: #1E2A44;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.75rem;
+  border-radius: 2px;
+}
+
+[dir="rtl"] .card-region-badge {
+  font-family: 'Tajawal', sans-serif;
+  letter-spacing: 0;
+}
+
+.card-body {
+  padding: 1.75rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.625rem;
+  font-weight: 500;
+  color: #1E2A44;
+  line-height: 1.1;
+}
+
+[dir="rtl"] .card-title {
+  font-family: 'Tajawal', sans-serif;
+  font-size: 1.5rem;
+}
+
+.card-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 300;
+  line-height: 1.75;
+  color: #1E2A44;
+  opacity: 0.65;
+  flex: 1;
+}
+
+[dir="rtl"] .card-desc {
+  font-family: 'Tajawal', sans-serif;
+  font-size: 0.9375rem;
+}
+
+.card-discover-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #C8A85F;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(200, 168, 95, 0.15);
+  transition: gap 0.2s, opacity 0.2s;
+}
+
+.card-discover-link:hover {
+  gap: 0.75rem;
+  opacity: 0.8;
+}
+
+.discover-arrow {
+  transition: transform 0.2s;
+}
+
+[dir="rtl"] .discover-arrow {
+  transform: scaleX(-1);
+}
+
+.card-discover-link:hover .discover-arrow {
+  transform: translateX(3px);
+}
+
+[dir="rtl"] .card-discover-link:hover .discover-arrow {
+  transform: scaleX(-1) translateX(3px);
+}
+
+/* ── Gold underline utility ────────────────────────────────── */
+.gold-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.gold-underline::after {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  bottom: 0;
+  width: 3rem;
+  height: 2px;
+  background: #C8A85F;
+}

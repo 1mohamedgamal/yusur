@@ -1,0 +1,16 @@
+<!--
+  ROOT SHELL — dir attribute synced to TranslationService signal.
+  Each section component appears EXACTLY ONCE.
+  <app-navbar> appears here and NOWHERE else.
+-->
+<div [attr.dir]="ts.dir()">
+  <app-navbar />
+  <main>
+    <app-hero />
+    <app-destinations />
+    <app-features />
+    <app-quote />
+    <app-contact />
+  </main>
+  <app-footer />
+</div>

@@ -1,0 +1,48 @@
+<section class="destinations-section" id="destinations">
+  <div class="section-container">
+
+    <div class="section-header" reveal>
+      <span class="section-label">{{ ts.t().destinations.sectionLabel }}</span>
+      <h2 class="section-title">{{ ts.t().destinations.title }}</h2>
+      <span class="gold-rule"></span>
+      <p class="section-subtitle" style="max-width:560px">{{ ts.t().destinations.subtitle }}</p>
+    </div>
+
+    <div class="destinations-grid">
+      @for (item of ts.t().destinations.items; track item.name; let i = $index) {
+
+        <article class="dest-card" reveal [revealDelay]="i * 130">
+
+          <!-- Full-bleed image -->
+          <div class="dest-card-img-wrap">
+            <img [src]="images[i]" [alt]="item.name" class="dest-card-img" loading="lazy">
+          </div>
+
+          <!-- Deep gradient overlay -->
+          <div class="dest-card-overlay"></div>
+
+          <!-- Region badge -->
+          <span class="dest-card-region">{{ item.region }}</span>
+
+          <!-- Bottom: title always visible, description reveals on hover -->
+          <div class="dest-card-content">
+            <h3 class="dest-card-title">{{ item.name }}</h3>
+            <div class="dest-card-reveal-wrap">
+              <span class="dest-card-reveal-line"></span>
+              <p class="dest-card-desc">{{ item.description }}</p>
+              <a href="#contact" class="dest-card-link">
+                {{ ts.t().destinations.discoverLink }}
+                <svg class="dest-card-link-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+        </article>
+
+      }
+    </div>
+
+  </div>
+</section>

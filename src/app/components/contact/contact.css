@@ -1,0 +1,243 @@
+.contact-section {
+  padding-top: 7rem;
+  padding-bottom: 7rem;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+}
+
+@media (min-width: 1024px) {
+  .contact-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: start;
+  }
+}
+
+/* ── Left column ──────────────────────────────────────────── */
+.section-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #C8A85F;
+}
+
+[dir="rtl"] .section-label {
+  font-family: 'Tajawal', sans-serif;
+  letter-spacing: 0.1em;
+}
+
+.contact-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  font-weight: 400;
+  color: #1E2A44;
+  line-height: 1.15;
+  padding-bottom: 1rem;
+}
+
+[dir="rtl"] .contact-title {
+  font-family: 'Tajawal', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.contact-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 300;
+  line-height: 1.8;
+  color: #1E2A44;
+  opacity: 0.6;
+}
+
+[dir="rtl"] .contact-subtitle {
+  font-family: 'Tajawal', sans-serif;
+  font-size: 1rem;
+}
+
+.trust-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  color: #1E2A44;
+  opacity: 0.7;
+}
+
+[dir="rtl"] .trust-item {
+  font-family: 'Tajawal', sans-serif;
+}
+
+.trust-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #C8A85F;
+  flex-shrink: 0;
+}
+
+/* ── Form ─────────────────────────────────────────────────── */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #1E2A44;
+  opacity: 0.6;
+}
+
+[dir="rtl"] .form-label {
+  font-family: 'Tajawal', sans-serif;
+  letter-spacing: 0;
+}
+
+.form-input {
+  background: #fff;
+  border: 1px solid rgba(35, 47, 73, 0.12);
+  border-radius: 4px;
+  padding: 0.875rem 1rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9375rem;
+  color: #1E2A44;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+[dir="rtl"] .form-input {
+  font-family: 'Tajawal', sans-serif;
+}
+
+.form-input::placeholder {
+  color: #1E2A44;
+  opacity: 0.3;
+}
+
+.form-input:focus {
+  border-color: #C8A85F;
+  box-shadow: 0 0 0 3px rgba(200, 168, 95, 0.1);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.form-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  background: #232F49;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.25s, transform 0.25s;
+  align-self: flex-start;
+}
+
+[dir="rtl"] .form-submit {
+  font-family: 'Tajawal', sans-serif;
+}
+
+.form-submit:hover {
+  background: #C8A85F;
+  color: #1E2A44;
+  transform: translateY(-1px);
+}
+
+.submit-arrow {
+  transition: transform 0.2s;
+}
+
+[dir="rtl"] .submit-arrow {
+  transform: scaleX(-1);
+}
+
+.form-submit:hover .submit-arrow {
+  transform: translateX(3px);
+}
+
+[dir="rtl"] .form-submit:hover .submit-arrow {
+  transform: scaleX(-1) translateX(3px);
+}
+
+/* ── Success ──────────────────────────────────────────────── */
+.success-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  min-height: 300px;
+  text-align: center;
+}
+
+.success-icon {
+  width: 72px;
+  height: 72px;
+  border: 1px solid rgba(200, 168, 95, 0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-message {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #1E2A44;
+}
+
+[dir="rtl"] .success-message {
+  font-family: 'Tajawal', sans-serif;
+}
+
+/* Gold underline */
+.gold-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.gold-underline::after {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  bottom: 0;
+  width: 3rem;
+  height: 2px;
+  background: #C8A85F;
+}

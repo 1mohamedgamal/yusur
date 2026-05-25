@@ -1,0 +1,89 @@
+<section class="features-section" id="features">
+  <div class="section-container">
+
+    <!-- Header -->
+    <div class="section-header" reveal>
+      <span class="section-label">{{ ts.t().features.sectionLabel }}</span>
+      <h2 class="section-title">{{ ts.t().features.title }}</h2>
+      <span class="gold-rule"></span>
+      <p class="section-subtitle" style="max-width:560px">{{ ts.t().features.subtitle }}</p>
+    </div>
+
+    <!-- Animated stats row -->
+    <div class="feat-stats" #statsEl reveal>
+      <div class="feat-stat">
+        <span class="feat-stat-num">{{ counters()[0] }}<span class="feat-stat-suffix">+</span></span>
+        <span class="feat-stat-label">{{ ts.t().features.stats[0].label }}</span>
+      </div>
+      <div class="feat-stat">
+        <span class="feat-stat-num">{{ counters()[1] }}<span class="feat-stat-suffix">%</span></span>
+        <span class="feat-stat-label">{{ ts.t().features.stats[1].label }}</span>
+      </div>
+      <div class="feat-stat">
+        <span class="feat-stat-num">{{ counters()[2] }}<span class="feat-stat-suffix">+</span></span>
+        <span class="feat-stat-label">{{ ts.t().features.stats[2].label }}</span>
+      </div>
+    </div>
+
+    <!-- Split: image panel left | feature list right -->
+    <div class="feat-split">
+
+      <!-- Image panel -->
+      <div class="feat-split-img-wrap" reveal>
+        <img
+          src="https://images.unsplash.com/photo-1764269722526-4bf446861589?w=900&h=1100&fit=crop&q=80"
+          alt="Guests in formal attire at a glamorous event"
+          class="feat-split-img"
+          loading="lazy"
+        >
+        <div class="feat-split-img-overlay"></div>
+        <span class="feat-split-corner feat-split-corner-tl"></span>
+        <span class="feat-split-corner feat-split-corner-br"></span>
+      </div>
+
+      <!-- Feature list -->
+      <div class="feat-list">
+        @for (item of ts.t().features.items; track item.title; let i = $index) {
+          <div class="feat-list-item" reveal [revealDelay]="i * 110">
+
+            <span class="feat-list-num">0{{ i + 1 }}</span>
+
+            <div class="feat-list-body">
+              <div class="feat-list-header-row">
+
+                @if (item.icon === 'compass') {
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8A85F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polygon points="16.24,7.76 14.12,14.12 7.76,16.24 9.88,9.88"/>
+                  </svg>
+                }
+                @if (item.icon === 'star') {
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8A85F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                  </svg>
+                }
+                @if (item.icon === 'diamond') {
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8A85F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 3h12l4 6-10 13L2 9z"/><path d="M2 9h20"/><path d="m6 3 4 6m4 0 4-6"/>
+                  </svg>
+                }
+                @if (item.icon === 'support') {
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8A85F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/>
+                  </svg>
+                }
+
+                <h3 class="feat-list-title">{{ item.title }}</h3>
+              </div>
+
+              <p class="feat-list-desc">{{ item.desc }}</p>
+            </div>
+
+          </div>
+        }
+      </div>
+
+    </div>
+
+  </div>
+</section>

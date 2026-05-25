@@ -1,0 +1,151 @@
+.footer-section {
+  padding-top: 5rem;
+  padding-bottom: 3rem;
+}
+
+/* Top row */
+.footer-top {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .footer-top {
+    grid-template-columns: 1fr auto auto;
+    align-items: start;
+    gap: 4rem;
+  }
+}
+
+/* Brand column */
+.footer-brand-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.footer-brand-name {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: #C8A85F;
+}
+
+[dir="rtl"] .footer-brand-name {
+  font-family: 'Tajawal', sans-serif;
+  letter-spacing: 0;
+  font-size: 1.25rem;
+}
+
+.footer-tagline {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1rem;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.35);
+  margin: 0;
+}
+
+[dir="rtl"] .footer-tagline {
+  font-family: 'Tajawal', sans-serif;
+  font-style: normal;
+  font-size: 0.9375rem;
+}
+
+/* Navigation */
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.footer-link {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+[dir="rtl"] .footer-link {
+  font-family: 'Tajawal', sans-serif;
+  letter-spacing: 0;
+}
+
+.footer-link:hover {
+  color: #C8A85F;
+}
+
+/* Social icons */
+.footer-social {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.social-icon {
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(200, 168, 95, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.45);
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s, background-color 0.2s;
+}
+
+.social-icon:hover {
+  border-color: #C8A85F;
+  color: #C8A85F;
+  background: rgba(200, 168, 95, 0.06);
+}
+
+/* Divider */
+.footer-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(200, 168, 95, 0.25), transparent);
+  margin-bottom: 2rem;
+}
+
+/* Bottom */
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: start;
+  }
+}
+
+.footer-copyright,
+.footer-credit {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.3);
+  margin: 0;
+}
+
+[dir="rtl"] .footer-copyright,
+[dir="rtl"] .footer-credit {
+  font-family: 'Tajawal', sans-serif;
+  font-size: 0.8125rem;
+}

@@ -1,0 +1,58 @@
+.nav-link {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.2s;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: #C8A85F;
+  transition: width 0.25s ease;
+}
+
+[dir="rtl"] .nav-link::after {
+  left: auto;
+  right: 0;
+}
+
+.nav-link:hover {
+  color: #C8A85F;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.btn-gold {
+  background: #C8A85F;
+  color: #1E2A44;
+  font-weight: 600;
+  display: inline-block;
+  text-decoration: none;
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 12px rgba(200, 168, 95, 0.25);
+}
+
+.btn-gold:hover {
+  background: #D4B878;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(200, 168, 95, 0.4);
+}
+
+.hamburger-line {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #C8A85F;
+  border-radius: 2px;
+  transition: all 0.25s ease;
+  transform-origin: center;
+}
