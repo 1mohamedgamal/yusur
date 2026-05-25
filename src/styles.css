@@ -219,6 +219,18 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   text-decoration: none;
   flex-shrink: 0;
 }
+.nav-logo-img {
+  height: 38px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+.footer-logo-img {
+  height: 34px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
 .nav-brand-text {
   font-size: 1.25rem;
   font-weight: 700;
